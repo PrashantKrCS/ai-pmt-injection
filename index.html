@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Web Summarizer Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Web Page Summarizer</h1>
+
+<p>Enter a URL to generate an AI summary.</p>
+
+<input id="urlInput" placeholder="Paste URL (example: article.html)">
+<button onclick="summarize()">Generate Summary</button>
+
+<label class="defense">
+<input type="checkbox" id="defenseToggle">
+Enable Prompt Injection Defense
+</label>
+
+<div id="loading"></div>
+
+<div id="summaryBox"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
