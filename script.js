@@ -53,7 +53,7 @@ return doc.body.innerText;
 function typeWriter(text){
 
 let i=0;
-const speed=25;
+const speed = 5;
 const summaryBox=document.getElementById("summaryBox");
 
 function typing(){
